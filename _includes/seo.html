@@ -38,8 +38,50 @@
   <meta property="og:url" content="{{ page.url | prepend: seo_url | replace: "/index.html", "/" }}">
 {% endif %}
 
-{% if page.excerpt %}
+{% if seo_description %}
+  <meta name="description" content="{{ seo_description }}">
   <meta property="og:description" content="{{ seo_description }}">
+{% endif %}
+
+{% if page.url == '/' %}
+  {% assign home_url = '/' | absolute_url %}
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "{{ home_url }}#website",
+        "url": {{ home_url | jsonify }},
+        "name": {{ site.title | jsonify }}
+      },
+      {
+        "@type": "ProfilePage",
+        "@id": {{ home_url | jsonify }},
+        "url": {{ home_url | jsonify }},
+        "isPartOf": {"@id": "{{ home_url }}#website"},
+        "mainEntity": {
+          "@type": "Person",
+          "@id": "{{ home_url }}#person",
+          "name": {{ site.author.name | jsonify }},
+          "url": {{ home_url | jsonify }},
+          "image": {{ site.author.avatar | absolute_url | jsonify }},
+          "affiliation": {
+            "@type": "CollegeOrUniversity",
+            "name": "Beijing University of Posts and Telecommunications",
+            "alternateName": "BUPT",
+            "url": "https://www.bupt.edu.cn/"
+          },
+          "sameAs": [
+            {{ site.author.orcid | jsonify }},
+            {{ site.author.github | prepend: 'https://github.com/' | jsonify }}
+            {% for link in site.author.profile_links %}{% if link.label == 'Hugging Face' %}, {{ link.url | jsonify }}{% endif %}{% endfor %}
+          ]
+        }
+      }
+    ]
+  }
+  </script>
 {% endif %}
 
 {% if site.twitter.username %}
