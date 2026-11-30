@@ -50,6 +50,7 @@
 .profile-links .fa-envelope { color: #3976ad; }
 .profile-links .fa-github { color: #633a87; }
 .profile-links .ai-orcid-square { color: #77a51c; }
+.profile-links .ai-google-scholar { color: #4285f4; }
 .profile-links .icon-huggingface::before { content: "🤗"; }
 .profile-links .icon-x::before { content: "𝕏"; color: #14171a; }
 .profile-links .fa-music { color: #191923; text-shadow: -1px -1px #25f4ee, 1px 1px #fe2c55; }

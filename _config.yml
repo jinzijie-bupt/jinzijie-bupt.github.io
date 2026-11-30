@@ -30,7 +30,7 @@ author:
   cv               : # e.g. files/cv.pdf
   employer         :
   pubmed           : 
-  googlescholar    : 
+  googlescholar    : "https://scholar.google.com/citations?user=UTfnoVsAAAAJ"
   email            : "jinzijie@bupt.edu.cn"
   researchgate     :  # e.g., "https://www.researchgate.net/profile/yourprofile"
   uri              :
