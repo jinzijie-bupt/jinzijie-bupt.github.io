@@ -3,7 +3,7 @@ permalink: /
 author_profile: true
 ---
 
-# About Me
+# <span aria-hidden="true">👋</span> About Me
 {: #about-me }
 
 Hi! I’m Zijie Jin, a Ph.D. candidate at the [School of Computer Science](https://scs.bupt.edu.cn/), Beijing University of Posts and Telecommunications (BUPT), supervised by [Shuai Zhao](https://teacher.bupt.edu.cn/zhaoshuai). Before that, I received my B.Eng. degree in Automation from the [School of Automation and Electrical Engineering](https://saee.ustb.edu.cn/) at the University of Science and Technology Beijing (USTB) in 2026, under the supervision of [Qing Li](https://saee.ustb.edu.cn/szdw/xsjs2/kzkxygcx/346c13ee30504a0cb64c4bc213693ee2.htm).
@@ -14,7 +14,7 @@ If you’d like to explore a research idea together or pool GPU resources for a 
 
 Email: [{{ site.author.email }}](mailto:{{ site.author.email }})
 
-# ⭐ Representative Works
+# <span aria-hidden="true">⭐</span> Representative Works
 {: #selected-work }
 
 <small><sup>†</sup> Corresponding author.</small>
@@ -31,7 +31,7 @@ Email: [{{ site.author.email }}](mailto:{{ site.author.email }})
   </li>
 </ol>
 
-# Education
+# <span aria-hidden="true">🎓</span> Education
 {: #education }
 
 <div class="education-list">
@@ -61,7 +61,7 @@ Email: [{{ site.author.email }}](mailto:{{ site.author.email }})
   </section>
 </div>
 
-# Research Experience
+# <span aria-hidden="true">🔬</span> Research Experience
 {: #research-experience }
 
 <section class="education-entry">
@@ -73,7 +73,7 @@ Email: [{{ site.author.email }}](mailto:{{ site.author.email }})
   </div>
 </section>
 
-# Collaborators
+# <span aria-hidden="true">🤝</span> Collaborators
 {: #collaborators }
 
 - **[Haoran Tao](https://github.com/thr-0731)** — Institute of Automation, Chinese Academy of Sciences
