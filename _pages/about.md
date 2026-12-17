@@ -14,6 +14,11 @@ If you’d like to explore a research idea together or pool GPU resources for a 
 
 Email: [{{ site.author.email }}](mailto:{{ site.author.email }})
 
+# <span aria-hidden="true">🔥</span> Latest News
+{: #news }
+
+One paper accepted to **ICLR 2027**. See you in San Francisco!
+
 # <span aria-hidden="true">⭐</span> Representative Works
 {: #selected-work }
 
@@ -21,10 +26,10 @@ Email: [{{ site.author.email }}](mailto:{{ site.author.email }})
 
 <ol class="representative-works">
   <li>
-    <strong class="work-label">[arXiv]</strong>
+    <strong class="work-label">[ICLR 2027]</strong>
     <strong>Zijie Jin</strong>, Shuai Zhao<sup>†</sup>, Haoran Tao, Chaomin Huang, Liwen Luo.
     <em class="work-title">Accuracy Is Not Evidence: Measuring and Training Evidence Dependence in Video Temporal Grounding</em>.
-    <span class="work-venue">arXiv:2611.30320</span>, 2026.
+    <a href="https://openreview.net/forum?id=R2PZ1c6FFq">[paper]</a>
     <a href="https://arxiv.org/abs/2611.30320">[preprint]</a>
     <a href="https://github.com/jinzijie-bupt/Accuracy-Is-Not-Evidence">[code]</a>
     <a href="https://jinzijie-bupt.github.io/Accuracy-Is-Not-Evidence/">[project]</a>
