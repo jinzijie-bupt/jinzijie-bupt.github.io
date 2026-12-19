@@ -48,6 +48,7 @@
 .profile-links a:hover, .profile-links a:focus-visible { text-decoration: underline; }
 .profile-links i { width: 1.35em; flex: none; text-align: center; font-style: normal; }
 .profile-links .fa-envelope { color: #3976ad; }
+.profile-links .fa-file-pdf { color: #b4232c; }
 .profile-links .fa-github { color: #633a87; }
 .profile-links .ai-orcid-square { color: #77a51c; }
 .profile-links .ai-google-scholar { color: #4285f4; }
