@@ -14,6 +14,11 @@ If you’d like to explore a research idea together or pool GPU resources for a 
 
 Email: [{{ site.author.email }}](mailto:{{ site.author.email }})
 
+# <span aria-hidden="true">🔥</span> Latest News
+{: #news }
+
+- *2026.12*: 🎉 One paper has been accepted to ICLR 2027! See you in San Francisco!
+
 # <span aria-hidden="true">⭐</span> Representative Works
 {: #selected-work }
 
@@ -45,11 +50,6 @@ Email: [{{ site.author.email }}](mailto:{{ site.author.email }})
     <a href="https://jinzijie-bupt.github.io/Whose-Gain-Is-It/" target="_blank" rel="noopener">[project]</a>
   </li>
 </ol>
-
-# <span aria-hidden="true">🔥</span> Latest News
-{: #news }
-
-- *2026.12*: 🎉 One paper has been accepted to ICLR 2027! See you in San Francisco!
 
 # <span aria-hidden="true">🎓</span> Education
 {: #education }
