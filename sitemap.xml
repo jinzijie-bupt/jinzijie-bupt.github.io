@@ -5,4 +5,5 @@ layout: null
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>{{ '/' | absolute_url | xml_escape }}</loc></url>
   <url><loc>{{ '/Accuracy-Is-Not-Evidence/' | absolute_url | xml_escape }}</loc></url>
+  <url><loc>{{ '/Whose-Gain-Is-It/' | absolute_url | xml_escape }}</loc></url>
 </urlset>
