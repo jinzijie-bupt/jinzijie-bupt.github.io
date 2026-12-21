@@ -8,7 +8,7 @@ author_profile: true
 
 Hi! I’m Zijie Jin, a Ph.D. candidate at the [School of Computer Science](https://scs.bupt.edu.cn/), Beijing University of Posts and Telecommunications (BUPT), supervised by [Shuai Zhao](https://teacher.bupt.edu.cn/zhaoshuai). Before that, I received my B.Eng. degree in Automation from the [School of Automation and Electrical Engineering](https://saee.ustb.edu.cn/) at the University of Science and Technology Beijing (USTB) in 2026, under the supervision of [Qing Li](https://saee.ustb.edu.cn/szdw/xsjs2/kzkxygcx/346c13ee30504a0cb64c4bc213693ee2.htm).
 
-My research interests include video understanding, multimodal learning and embodied intelligence.
+My research interests include video understanding and multimodal learning.
 
 If you’d like to explore a research idea together or pool GPU resources for a shared experiment, I’d love to hear from you.
 
@@ -65,18 +65,6 @@ Email: [{{ site.author.email }}](mailto:{{ site.author.email }})
     </div>
   </section>
 </div>
-
-# <span aria-hidden="true">🔬</span> Research Experience
-{: #research-experience }
-
-<section class="education-entry">
-  <img class="school-seal" src="{{ '/images/casia-emblem.jpg' | relative_url }}" alt="">
-  <div>
-    <h2>Institute of Automation, Chinese Academy of Sciences</h2>
-    <p>Research Intern · Feb 2025 – Aug 2025</p>
-    <p>Supervised by <a href="https://people.ucas.edu.cn/~tianbin">Bin Tian</a>.</p>
-  </div>
-</section>
 
 # <span aria-hidden="true">🤝</span> Collaborators
 {: #collaborators }
