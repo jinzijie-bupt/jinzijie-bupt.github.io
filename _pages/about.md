@@ -39,6 +39,8 @@ Email: [{{ site.author.email }}](mailto:{{ site.author.email }})
 # <span aria-hidden="true">📚</span> Selected Publications
 {: #selected-publications }
 
+<small><sup>†</sup> Corresponding author.</small>
+
 <ol class="representative-works">
   <li>
     <strong class="work-label">[arXiv]</strong>
