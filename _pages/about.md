@@ -41,11 +41,11 @@ Email: [{{ site.author.email }}](mailto:{{ site.author.email }})
 
 <ol class="representative-works">
   <li>
-    <strong class="work-label">[Preprint]</strong>
+    <strong class="work-label">[arXiv]</strong>
     <strong>Zijie Jin</strong>, Shuai Zhao<sup>†</sup>, Haoran Tao, Chaomin Huang.
     <em class="work-title">Whose Gain Is It? Separating Protocol from Method in Video Temporal Grounding</em>.
-    <span class="work-venue">Submitted to arXiv</span>, 2026.
-    <span title="Awaiting public release on arXiv" aria-disabled="true">[paper]</span>
+    <span class="work-venue">arXiv:2612.34834</span>, 2026.
+    <a href="https://arxiv.org/abs/2612.34834" target="_blank" rel="noopener">[paper]</a>
     <a href="https://github.com/jinzijie-bupt/Whose-Gain-Is-It" target="_blank" rel="noopener">[code]</a>
     <a href="https://jinzijie-bupt.github.io/Whose-Gain-Is-It/" target="_blank" rel="noopener">[project]</a>
   </li>
