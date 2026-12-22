@@ -120,6 +120,8 @@
   gap: clamp(.7rem, 2vw, 1.4rem);
 }
 .school-seal {
+  display: block;
+  border-radius: 50%;
   width: clamp(3rem, 8vw, 5rem);
   aspect-ratio: 1;
   object-fit: contain;
