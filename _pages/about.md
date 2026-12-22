@@ -56,7 +56,7 @@ Email: [{{ site.author.email }}](mailto:{{ site.author.email }})
 
 <div class="education-list">
   <section class="education-entry">
-    <span class="school-seal bupt-seal" aria-hidden="true"></span>
+    <img class="school-seal" src="images/bupt-seal.svg" alt="">
     <div>
       <h2>Beijing University of Posts and Telecommunications</h2>
       <p>Ph.D. candidate, <a href="https://scs.bupt.edu.cn/">School of Computer Science</a> · 2026~present</p>
@@ -64,7 +64,7 @@ Email: [{{ site.author.email }}](mailto:{{ site.author.email }})
     </div>
   </section>
   <section class="education-entry">
-    <span class="school-seal ustb-seal" aria-hidden="true"></span>
+    <img class="school-seal" src="images/ustb-seal.svg" alt="">
     <div>
       <h2>University of Science and Technology Beijing</h2>
       <p>B.Eng. in Automation, <a href="https://saee.ustb.edu.cn/">School of Automation and Electrical Engineering</a> · 2022~2026</p>
@@ -72,7 +72,7 @@ Email: [{{ site.author.email }}](mailto:{{ site.author.email }})
     </div>
   </section>
   <section class="education-entry">
-    <span class="school-seal csu-seal" aria-hidden="true"></span>
+    <img class="school-seal" src="images/csu-seal.svg" alt="">
     <div>
       <h2>Central South University</h2>
       <p>Domestic exchange student, <a href="https://soa.csu.edu.cn/">School of Automation</a> · Sep 2024 – Jan 2025</p>
