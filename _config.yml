@@ -23,6 +23,7 @@ baidu_site_verification  :  # get baidu_site_verification from https://ziyuan.ba
 # Site Author
 author:
   name             : "Zijie Jin"
+  name_zh          : "金子杰"
   avatar           : "images/zijie-jin.jpg"
   bio              : 'Ph.D. candidate, <a href="https://scs.bupt.edu.cn/">School of Computer Science</a>, BUPT'
   location         : 
