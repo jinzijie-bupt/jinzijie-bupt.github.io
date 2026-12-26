@@ -63,7 +63,7 @@ Email: [{{ site.author.email }}](mailto:{{ site.author.email }})
     </a>
     <div>
       <h2>Beijing University of Posts and Telecommunications</h2>
-      <p>Ph.D. candidate, <a href="https://scs.bupt.edu.cn/">School of Computer Science</a> · 2026~present</p>
+      <p>Ph.D. candidate, <a href="https://scs.bupt.edu.cn/">School of Computer Science</a> · Sep 2026 – Present</p>
       <p>Advised by <a href="https://teacher.bupt.edu.cn/zhaoshuai">Shuai Zhao</a>.</p>
     </div>
   </section>
@@ -73,7 +73,7 @@ Email: [{{ site.author.email }}](mailto:{{ site.author.email }})
     </a>
     <div>
       <h2>University of Science and Technology Beijing</h2>
-      <p>B.Eng. in Automation, <a href="https://saee.ustb.edu.cn/">School of Automation and Electrical Engineering</a> · 2022~2026</p>
+      <p>B.Eng. in Automation, <a href="https://saee.ustb.edu.cn/">School of Automation and Electrical Engineering</a> · Aug 2022 – Jun 2026</p>
       <p>Advised by <a href="https://saee.ustb.edu.cn/szdw/xsjs2/kzkxygcx/346c13ee30504a0cb64c4bc213693ee2.htm">Qing Li</a>.</p>
     </div>
   </section>
