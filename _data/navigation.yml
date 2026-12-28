@@ -9,5 +9,7 @@ main:
     url: "#selected-publications"
   - title: "Education"
     url: "#education"
+  - title: "Honors"
+    url: "#honors"
   - title: "Collaborators"
     url: "#collaborators"

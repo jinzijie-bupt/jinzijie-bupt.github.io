@@ -74,7 +74,7 @@ Email: [{{ site.author.email }}](mailto:{{ site.author.email }})
     <div>
       <h2>University of Science and Technology Beijing</h2>
       <p>B.Eng. in Automation, <a href="https://saee.ustb.edu.cn/">School of Automation and Electrical Engineering</a> · Aug 2022 – Jun 2026</p>
-      <p>Advised by <a href="https://saee.ustb.edu.cn/szdw/xsjs2/kzkxygcx/346c13ee30504a0cb64c4bc213693ee2.htm">Qing Li</a>.</p>
+      <p>GPA: 3.8/4.0 · Advised by <a href="https://saee.ustb.edu.cn/szdw/xsjs2/kzkxygcx/346c13ee30504a0cb64c4bc213693ee2.htm">Qing Li</a>.</p>
     </div>
   </section>
   <section class="education-entry">
@@ -88,6 +88,17 @@ Email: [{{ site.author.email }}](mailto:{{ site.author.email }})
     </div>
   </section>
 </div>
+
+# <span aria-hidden="true">🏆</span> Honors & Awards
+{: #honors }
+
+<ul class="honors-list">
+  <li><span><strong>Outstanding Graduate</strong>, University of Science and Technology Beijing</span><time datetime="2026">2026</time></li>
+  <li><span>Liu Qin Scholarship (Science and Technology Star)</span><time datetime="2026-04">Apr 2026</time></li>
+  <li><span>Zenith Steel Scholarship</span><span><time datetime="2025-11">Nov 2025</time>, <time datetime="2023-11">Nov 2023</time></span></li>
+  <li><span>Bright Laser Technologies (BLT) Scholarship</span><time datetime="2024-11">Nov 2024</time></li>
+  <li><span><strong>National First Prize</strong>, China Collegiate Computer Games Championship</span><time datetime="2023-08">Aug 2023</time></li>
+</ul>
 
 # <span aria-hidden="true">🤝</span> Collaborators
 {: #collaborators }
