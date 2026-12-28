@@ -14,6 +14,7 @@ google_scholar_stats_use_cdn : true
 
 # google analytics
 google_analytics_id      :  # get google_analytics_id from https://analytics.google.com/analytics/
+feedpulse_site_id        : "b1835ac9-b544-449a-9481-09a908270795"
 
 # SEO Related
 google_site_verification : "zAyU4YnOQ1fq732HSp9gGSyNE1K9TM7ifZqCM3y11ns"

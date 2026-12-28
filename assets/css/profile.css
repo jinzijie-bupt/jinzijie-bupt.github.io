@@ -263,3 +263,38 @@
 @media (max-width: 640px) {
   .honors-list li { grid-template-columns: 1fr; margin-bottom: .9rem; }
 }
+
+.visitor-section { display: flow-root; margin-bottom: 2rem; }
+.visitor-layout {
+  display: grid;
+  grid-template-columns: minmax(250px, 320px) minmax(0, 1fr);
+  align-items: center;
+  gap: 1.5rem;
+  max-width: 48rem;
+}
+.visitor-layout iframe {
+  display: block;
+  width: 100%;
+  max-width: 320px;
+  justify-self: center;
+  border: 0;
+}
+.visitor-summary { color: #526679; font-size: .92rem; }
+.visitor-total strong { color: #234f87; font-size: 1.8rem; margin-right: .22rem; }
+.visitor-label { margin: .6rem 0; color: #273f51; font-weight: 600; }
+.visitor-countries { list-style: none; padding: 0; margin: 0; }
+.visitor-countries li {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  font-variant-numeric: tabular-nums;
+  margin-bottom: .6rem;
+  padding-bottom: .28rem;
+  background: linear-gradient(to right, #4779af var(--share), #ebf0f6 var(--share)) left bottom / 100% 3px no-repeat;
+}
+.visitor-status:empty { display: none; }
+.visitor-summary small { display: block; margin-top: 1rem; font-size: .82rem; }
+@media (max-width: 640px) {
+  .visitor-layout { grid-template-columns: 1fr; gap: .25rem; }
+}
+@media print { .visitor-section { display: none; } }

@@ -85,3 +85,7 @@ Email: [{{ site.author.email }}](mailto:{{ site.author.email }})
 
 - **[Haoran Tao](https://github.com/thr-0731)** — Institute of Automation, Chinese Academy of Sciences
 - **[Chaomin Huang](https://orcid.org/0009-0005-7156-6823)** — Peking University Shenzhen Research Institute
+
+{% if site.feedpulse_site_id and jekyll.environment == "production" %}
+{% include visitors.html %}
+{% endif %}
