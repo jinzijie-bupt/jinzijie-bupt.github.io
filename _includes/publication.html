@@ -24,8 +24,8 @@
       <a href="https://arxiv.org/abs/{{ paper.arxiv }}" target="_blank" rel="noopener" title="arXiv:{{ paper.arxiv }}"><i class="fas fa-file-alt" aria-hidden="true"></i>Paper</a>
       <a href="https://github.com/{{ site.author.github }}/{{ paper.slug }}" target="_blank" rel="noopener"><i class="fab fa-github" aria-hidden="true"></i>Code</a>
       <a href="{{ site.url }}/{{ paper.slug }}/" target="_blank" rel="noopener"><i class="fas fa-globe" aria-hidden="true"></i>Project</a>
-      {% if paper.models %}<a href="{{ paper.models }}" target="_blank" rel="noopener"><i class="fas fa-cube" aria-hidden="true"></i>Models</a>{% endif %}
-      {% if paper.data %}<a href="{{ paper.data }}" target="_blank" rel="noopener"><i class="fas fa-database" aria-hidden="true"></i>Data</a>{% endif %}
+      {% if paper.models %}<a href="{{ paper.models }}" target="_blank" rel="noopener"><img src="images/hugging-face.svg" alt="">Models</a>{% endif %}
+      {% if paper.data %}<a href="{{ paper.data }}" target="_blank" rel="noopener"><img src="images/hugging-face.svg" alt="">Data</a>{% endif %}
     </div>
   </div>
 </article>

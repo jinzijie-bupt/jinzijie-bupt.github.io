@@ -202,6 +202,7 @@
   text-decoration: none;
 }
 .publication-links i { font-size: .92em; }
+.publication-links img { width: auto; height: 1.2em; }
 .page__content .publication-links a:hover,
 .page__content .publication-links a:focus-visible {
   background: #eff5fc;
@@ -220,7 +221,8 @@
     padding: .42rem .15rem;
     font-size: .84rem;
   }
-  .publication-links i { font-size: 1.05em; }
+  .publication-links i { font-size: 1.05em; line-height: 1.2rem; }
+  .publication-links img { height: 1.2rem; }
 }
 .education-list { display: grid; gap: 1.5rem; }
 .education-entry {
