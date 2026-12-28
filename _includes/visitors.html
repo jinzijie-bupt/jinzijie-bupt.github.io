@@ -1,15 +1,11 @@
-<section class="visitor-section" aria-labelledby="visitors" data-site="{{ site.feedpulse_site_id | escape }}">
-  <h1 id="visitors"><span aria-hidden="true">🌍</span> Visitor Locations</h1>
-  <div class="visitor-layout">
-    <iframe title="Interactive globe of visits in the last 24 hours" src="{{ '/assets/visitor-globe.html' | relative_url }}"
-            sandbox="allow-scripts allow-popups allow-popups-to-escape-sandbox" referrerpolicy="no-referrer" width="320" height="294"></iframe>
-    <div class="visitor-summary">
-      <div class="visitor-total"><strong>—</strong> visits in total</div>
-      <div class="visitor-label">Top countries and regions</div>
-      <ol class="visitor-countries"></ol>
-      <p class="visitor-status" role="status">Loading visit counts…</p>
-      <small>Locations are estimated from IP addresses by <a href="https://feed-pulse.com/privacy" target="_blank" rel="noopener noreferrer">FeedPulse</a>.</small>
-    </div>
+<section class="visitor-section" id="visitors" aria-label="Visitor locations" data-site="{{ site.feedpulse_site_id | escape }}">
+  <canvas width="312" height="312" data-map="{{ '/assets/visitor-map.json' | relative_url }}"
+          aria-hidden="true" title="Drag to rotate · Tap to recenter · One marker per country or region"></canvas>
+  <div class="visitor-summary">
+    <div class="visitor-total"><strong>—</strong> visits · All time</div>
+    <select aria-label="Visits by country or region since tracking began" hidden></select>
+    <div class="visitor-status" role="status">Loading locations…</div>
+    <small>IP estimates by <a href="https://feed-pulse.com/privacy" target="_blank" rel="noopener noreferrer">FeedPulse</a></small>
   </div>
 </section>
-<script defer src="{{ '/assets/js/visitors.js' | relative_url }}"></script>
+<script defer src="{{ '/assets/js/visitors.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
