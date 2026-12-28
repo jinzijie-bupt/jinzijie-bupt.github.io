@@ -1,0 +1,34 @@
+- heading: Representative Works
+  anchor: selected-work
+  icon: ⭐
+  papers:
+    - slug: Accuracy-Is-Not-Evidence
+      short_title: Accuracy Is Not Evidence
+      title: "Accuracy Is Not Evidence: Measuring and Training Evidence Dependence in Video Temporal Grounding"
+      authors: [Zijie Jin, Shuai Zhao, Haoran Tao, Chaomin Huang, Liwen Luo]
+      corresponding: Shuai Zhao
+      venue: ICLR 2027
+      arxiv: "2611.30320"
+      figure: images/accuracy-is-not-evidence.png
+      alt: Two models predict the same time interval, but masking the event frames affects their confidence differently.
+      summary: We mask either event frames or unrelated frames and compare the model’s confidence in the same answer. Training on this difference made all five models rely more on event frames.
+      models: https://huggingface.co/collections/jinzijie-bupt/accuracy-is-not-evidence-6b2cde09de83231e77da9de4
+      data: https://huggingface.co/datasets/jinzijie-bupt/Accuracy-Is-Not-Evidence
+
+- heading: Selected Publications
+  anchor: selected-publications
+  icon: 📚
+  papers:
+    - slug: Whose-Gain-Is-It
+      short_title: Whose Gain Is It?
+      title: "Whose Gain Is It? Separating Protocol from Method in Video Temporal Grounding"
+      authors: [Zijie Jin, Shuai Zhao, Haoran Tao, Chaomin Huang]
+      corresponding: Shuai Zhao
+      venue: arXiv 2026
+      preprint: true
+      arxiv: "2612.34834"
+      figure: images/whose-gain-is-it.png
+      alt: Recall gains for eleven checkpoints under the original and reference evaluation protocols.
+      summary: On Charades-STA, changing the evaluation protocol shifted the measured gain by more than 10 R@0.5 points for 7 of 11 checkpoints.
+      models: https://huggingface.co/collections/jinzijie-bupt/whose-gain-is-it-6b292ec7fb5d0fa5a1d0fdca
+      data: https://huggingface.co/datasets/jinzijie-bupt/Whose-Gain-Is-It

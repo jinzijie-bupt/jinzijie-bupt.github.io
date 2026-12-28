@@ -19,39 +19,18 @@ Email: [{{ site.author.email }}](mailto:{{ site.author.email }})
 
 - *2026.12*: 🎉 One paper has been accepted to ICLR 2027! See you in San Francisco!
 
-# <span aria-hidden="true">⭐</span> Representative Works
-{: #selected-work }
+{% for group in site.data.publications %}
+<h1 id="{{ group.anchor }}">
+  <span class="publication-heading">
+    <span><span aria-hidden="true">{{ group.icon }}</span> {{ group.heading }}</span>
+    <small><sup>†</sup> Corresponding author.</small>
+  </span>
+</h1>
 
-<small><sup>†</sup> Corresponding author.</small>
-
-<ol class="representative-works">
-  <li>
-    <strong class="work-label">[ICLR]</strong>
-    <strong>Zijie Jin</strong>, Shuai Zhao<sup>†</sup>, Haoran Tao, Chaomin Huang, Liwen Luo.
-    <em class="work-title">Accuracy Is Not Evidence: Measuring and Training Evidence Dependence in Video Temporal Grounding</em>.
-    <span class="work-venue">International Conference on Learning Representations (ICLR)</span>, 2027.
-    <a href="https://arxiv.org/abs/2611.30320">[preprint]</a>
-    <a href="https://github.com/jinzijie-bupt/Accuracy-Is-Not-Evidence">[code]</a>
-    <a href="https://jinzijie-bupt.github.io/Accuracy-Is-Not-Evidence/">[project]</a>
-  </li>
-</ol>
-
-# <span aria-hidden="true">📚</span> Selected Publications
-{: #selected-publications }
-
-<small><sup>†</sup> Corresponding author.</small>
-
-<ol class="representative-works">
-  <li>
-    <strong class="work-label">[arXiv]</strong>
-    <strong>Zijie Jin</strong>, Shuai Zhao<sup>†</sup>, Haoran Tao, Chaomin Huang.
-    <em class="work-title">Whose Gain Is It? Separating Protocol from Method in Video Temporal Grounding</em>.
-    <span class="work-venue">arXiv:2612.34834</span>, 2026.
-    <a href="https://arxiv.org/abs/2612.34834" target="_blank" rel="noopener">[paper]</a>
-    <a href="https://github.com/jinzijie-bupt/Whose-Gain-Is-It" target="_blank" rel="noopener">[code]</a>
-    <a href="https://jinzijie-bupt.github.io/Whose-Gain-Is-It/" target="_blank" rel="noopener">[project]</a>
-  </li>
-</ol>
+{% for paper in group.papers %}
+{% include publication.html %}
+{% endfor %}
+{% endfor %}
 
 # <span aria-hidden="true">🎓</span> Education
 {: #education }
