@@ -175,6 +175,7 @@
 .publication-dialog { width: fit-content; max-width: 94vw; padding: .75rem 1rem; }
 .publication-dialog img { max-height: 76dvh; }
 .page__content .publication h2 {
+  color: #234f87;
   margin: 0;
   border: 0;
   padding: 0;
@@ -189,7 +190,7 @@
 .publication-authors strong { color: #233649; }
 .page__content .publication-summary { color: #526273; font-size: .96rem; }
 .publication-links { display: flex; flex-wrap: wrap; gap: .4rem; margin-top: .8rem; }
-.page__content .publication-links a {
+.page__content .publication-links :is(a, .publication-pending) {
   display: inline-flex;
   align-items: center;
   gap: .35rem;
@@ -200,6 +201,11 @@
   font-size: .88rem;
   font-weight: 600;
   text-decoration: none;
+}
+.page__content .publication-links .publication-pending {
+  color: #637284;
+  border-color: #dce3ea;
+  background: #f6f8fa;
 }
 .publication-links i { font-size: .92em; }
 .publication-links img { width: auto; height: 1.2em; }
@@ -214,7 +220,7 @@
 }
 @media (max-width: 450px) {
   .publication-links { gap: .28rem; }
-  .page__content .publication-links a {
+  .page__content .publication-links :is(a, .publication-pending) {
     flex: 1;
     flex-direction: column;
     gap: .18rem;

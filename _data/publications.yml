@@ -19,6 +19,19 @@
   anchor: selected-publications
   icon: 📚
   papers:
+    - slug: Deixis
+      short_title: Deixis
+      title: "Deixis: Following Counterfactual Robot Instructions through Two Points"
+      authors: [Zijie Jin, Shuai Zhao, Chaomin Huang, Haoran Tao, Tianchi Xu, Changyue Shi, Yufeng Zhang, Jianguo Qiu]
+      corresponding: Shuai Zhao
+      venue: arXiv 2026
+      preprint: true
+      figure: images/deixis.png
+      alt: A vision-language model marks the ramekin to pick up and the plate to place it on. The robot policy uses these two points to guide its actions.
+      summary: Deixis turns a robot instruction into two points, one for what to pick up and one for where to place it. On LIBERO-CF Spatial, this raised X-VLA’s success rate from 7% to 53%.
+      models: https://huggingface.co/collections/jinzijie-bupt/deixis-6b335a2e0444e0ac9a098ce0
+      data: https://huggingface.co/datasets/jinzijie-bupt/Deixis
+
     - slug: Whose-Gain-Is-It
       short_title: Whose Gain Is It?
       title: "Whose Gain Is It? Separating Protocol from Method in Video Temporal Grounding"
