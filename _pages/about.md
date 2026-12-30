@@ -8,7 +8,7 @@ author_profile: true
 
 Hi! I’m Zijie Jin, a Ph.D. candidate at the [School of Computer Science](https://scs.bupt.edu.cn/), Beijing University of Posts and Telecommunications (BUPT), supervised by [Shuai Zhao](https://teacher.bupt.edu.cn/zhaoshuai). Before that, I received my B.Eng. degree in Automation from the [School of Automation and Electrical Engineering](https://saee.ustb.edu.cn/) at the University of Science and Technology Beijing (USTB) in 2026, under the supervision of [Qing Li](https://saee.ustb.edu.cn/szdw/xsjs2/kzkxygcx/346c13ee30504a0cb64c4bc213693ee2.htm).
 
-My research interests include video understanding and multimodal learning.
+**Research interests** · Video understanding and multimodal learning
 
 If you’d like to explore a research idea together or pool GPU resources for a shared experiment, I’d love to hear from you.
 
@@ -17,7 +17,7 @@ Email: [{{ site.author.email }}](mailto:{{ site.author.email }})
 # <span aria-hidden="true">🔥</span> Latest News
 {: #news }
 
-- *2026.12*: 🎉 One paper has been accepted to ICLR 2027! See you in San Francisco!
+- *2026.12*: 🎉 One paper has been accepted to **ICLR 2027**! See you in San Francisco!
 
 {% for group in site.data.publications %}
 <h1 id="{{ group.anchor }}">
@@ -42,7 +42,7 @@ Email: [{{ site.author.email }}](mailto:{{ site.author.email }})
     </a>
     <div>
       <h2>Beijing University of Posts and Telecommunications</h2>
-      <p>Ph.D. candidate, <a href="https://scs.bupt.edu.cn/">School of Computer Science</a> · Sep 2026 – Present</p>
+      <p>Ph.D. candidate in Computer Science and Technology, <a href="https://scs.bupt.edu.cn/">School of Computer Science</a> <span class="education-dates">· Sep 2026 – Present</span></p>
       <p>Advised by <a href="https://teacher.bupt.edu.cn/zhaoshuai">Shuai Zhao</a>.</p>
     </div>
   </section>
@@ -52,7 +52,7 @@ Email: [{{ site.author.email }}](mailto:{{ site.author.email }})
     </a>
     <div>
       <h2>University of Science and Technology Beijing</h2>
-      <p>B.Eng. in Automation, <a href="https://saee.ustb.edu.cn/">School of Automation and Electrical Engineering</a> · Aug 2022 – Jun 2026</p>
+      <p>B.Eng. in Automation, <a href="https://saee.ustb.edu.cn/">School of Automation and Electrical Engineering</a> <span class="education-dates">· Aug 2022 – Jun 2026</span></p>
       <p>GPA: 3.8/4.0 · Advised by <a href="https://saee.ustb.edu.cn/szdw/xsjs2/kzkxygcx/346c13ee30504a0cb64c4bc213693ee2.htm">Qing Li</a>.</p>
     </div>
   </section>
@@ -62,7 +62,7 @@ Email: [{{ site.author.email }}](mailto:{{ site.author.email }})
     </a>
     <div>
       <h2>Central South University</h2>
-      <p>Domestic exchange student, <a href="https://soa.csu.edu.cn/">School of Automation</a> · Sep 2024 – Jan 2025</p>
+      <p>Domestic exchange student in Automation, <a href="https://soa.csu.edu.cn/">School of Automation</a> <span class="education-dates">· Sep 2024 – Jan 2025</span></p>
       <p>I spent a semester taking courses at CSU during my undergraduate studies at USTB.</p>
     </div>
   </section>
