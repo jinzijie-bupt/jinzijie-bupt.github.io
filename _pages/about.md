@@ -72,7 +72,7 @@ Email: [{{ site.author.email }}](mailto:{{ site.author.email }})
 {: #honors }
 
 <ul class="honors-list">
-  <li><span><strong>Outstanding Graduate</strong>, University of Science and Technology Beijing</span><time datetime="2026">2026</time></li>
+  <li><span><strong>Outstanding Graduate</strong>, University of Science and Technology Beijing</span><time datetime="2026-06">Jun 2026</time></li>
   <li><span>Liu Qin Scholarship (Science and Technology Star)</span><time datetime="2026-04">Apr 2026</time></li>
   <li><span title="北京科技大学优秀三好学生">Outstanding All-Round Student, USTB</span><span><time datetime="2025-11">Nov 2025</time>, <time datetime="2024-11">Nov 2024</time>, <time datetime="2023-11">Nov 2023</time></span></li>
   <li><span>Zenith Steel Scholarship</span><span><time datetime="2025-11">Nov 2025</time>, <time datetime="2023-11">Nov 2023</time></span></li>
