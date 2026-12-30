@@ -26,6 +26,7 @@
       corresponding: Shuai Zhao
       venue: arXiv 2026
       preprint: true
+      arxiv: "2612.46275"
       figure: images/deixis.png
       alt: A vision-language model marks the ramekin to pick up and the plate to place it on. The robot policy uses these two points to guide its actions.
       summary: Deixis turns a robot instruction into two points, one for what to pick up and one for where to place it. On LIBERO-CF Spatial, this raised X-VLA’s success rate from 7% to 53%.
