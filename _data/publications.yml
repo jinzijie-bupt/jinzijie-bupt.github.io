@@ -19,6 +19,19 @@
   anchor: selected-publications
   icon: 📚
   papers:
+    - slug: TRIAD
+      short_title: TRIAD
+      title: "TRIAD: Training and Reading Interval Answer Distributions for Moment Retrieval and Highlight Detection"
+      authors: [Zijie Jin, Shuai Zhao, Haoran Tao, Chaomin Huang]
+      corresponding: Shuai Zhao
+      venue: arXiv 2027
+      preprint: true
+      figure: images/triad.png
+      alt: Three training targets guide one video model to return the best moment, rank all matching moments, or score clips for highlights.
+      summary: TRIAD uses one video model to find the best moment, rank matching moments, and score highlights. On QVHighlights, it improved retrieval and highlight mAP by 4.2 and 2.6 points, respectively, over an RL-trained Qwen3-VL-8B.
+      models: https://huggingface.co/collections/jinzijie-bupt/triad-6b377bb17c7db7e17820f0a5
+      data: https://huggingface.co/datasets/jinzijie-bupt/TRIAD-data
+
     - slug: Deixis
       short_title: Deixis
       title: "Deixis: Following Counterfactual Robot Instructions through Two Points"
