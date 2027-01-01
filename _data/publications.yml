@@ -9,8 +9,8 @@
       corresponding: Shuai Zhao
       venue: ICLR 2027
       arxiv: "2611.30320"
-      figure: images/accuracy-is-not-evidence.png
-      alt: Two models predict the same time interval, but masking the event frames affects their confidence differently.
+      figure: images/accuracy-is-not-evidence-fig2.png
+      alt: Masking event frames and unrelated frames reveals how much a video model relies on visual evidence. The same comparison guides training.
       summary: We mask either event frames or unrelated frames and compare the model’s confidence in the same answer. Training on this difference made all five models rely more on event frames.
       models: https://huggingface.co/collections/jinzijie-bupt/accuracy-is-not-evidence-6b2cde09de83231e77da9de4
       data: https://huggingface.co/datasets/jinzijie-bupt/Accuracy-Is-Not-Evidence
